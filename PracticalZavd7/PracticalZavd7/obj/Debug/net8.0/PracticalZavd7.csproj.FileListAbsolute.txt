@@ -1,0 +1,14 @@
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\bin\Debug\net8.0\PracticalZavd7.exe
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\bin\Debug\net8.0\PracticalZavd7.deps.json
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\bin\Debug\net8.0\PracticalZavd7.runtimeconfig.json
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\bin\Debug\net8.0\PracticalZavd7.dll
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\bin\Debug\net8.0\PracticalZavd7.pdb
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\PracticalZavd7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\PracticalZavd7.AssemblyInfoInputs.cache
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\PracticalZavd7.AssemblyInfo.cs
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\PracticalZavd7.csproj.CoreCompileInputs.cache
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\PracticalZavd7.dll
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\refint\PracticalZavd7.dll
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\PracticalZavd7.pdb
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\PracticalZavd7.genruntimeconfig.cache
+C:\Users\renat\source\repos\PracticalZavd7\PracticalZavd7\obj\Debug\net8.0\ref\PracticalZavd7.dll
